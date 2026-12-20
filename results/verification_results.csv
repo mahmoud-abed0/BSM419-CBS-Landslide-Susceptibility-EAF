@@ -1,0 +1,20 @@
+﻿ID,lat,lon,Type,area_ha,Before_image_date,After_image_date,Result (clear/partial/not visible),Checked_by,Note
+V01,38.28897,38.54922,Earth_Slide,1.45,2022-10,2024-11,not visible,MAHMOUD M H ABED,"same morphology in 2022, no fresh scar visible"
+V02,38.25179,38.22542,Rock_Fall,2.05,2022-04,2023-06,not visible,MAHMOUD M H ABED,"rock fall, scattered boulders possible but no clear new scar"
+V03,38.25064,38.21299,Rock_Fall,0.72,2018-03,2023-06,partial,MAHMOUD M H ABED,"light debris near top and possible rockfall tracks, nearest pre-event image 2018"
+V04,38.20538,38.44706,Earth_Slide,0.57,2020-08,2024-11,not visible,MAHMOUD M H ABED,"low-resolution pre-event image, post-event image mostly in shadow"
+V05,38.18129,38.659,Rock_Avalanche,0.67,,,clear,MAHMOUD M H ABED,"vegetation removed along the track, fresh rock debris at the toe"
+V06,38.1804,37.98863,Rock_Fall,0.29,,2025-08,partial,MAHMOUD M H ABED,"boulders along the runout path in 2025, pre-event image too blurry to confirm"
+V07,38.16991,37.99068,Rock_Fall,1.45,2022-10,2025-08,not visible,MAHMOUD M H ABED,"vegetation intact, pre-event image blurry"
+V11,38.1262,38.59685,Debris_Avalanche,0.74,2020-08,,partial,Ahmad Shadab Nazari,"lighter strip with fewer shrubs, no distinct scar, different viewing angles"
+V12,38.12043,38.59686,Debris_Avalanche,0.35,,,partial,Ahmad Shadab Nazari,"light debris tongue matching the polygon after the event, pre-event image too blurry"
+V13,38.05592,38.45163,Complex(Rock_Slide-Debris_Avalanche),1.22,2020-08,2024-11,clear,Ahmad Shadab Nazari,"new hummocky debris surface, trees removed, road section crossing the landslide rebuilt"
+V14,38.04018,38.71165,Debris_Avalanche,0.57,2020-12,2024-07,partial,Ahmad Shadab Nazari,"possible debris track with fewer shrubs, sensor colour difference"
+V15,37.99158,38.38021,Rock_Avalanche,2.8,2020-08,2025-08,clear,Ahmad Shadab Nazari,"fresh bright rock debris in the lower half, shrubs buried"
+V18,37.92795,38.00637,Earth_Slide,0.34,2022-09,,clear,Ahmad Shadab Nazari,smooth slope replaced by a head scarp and fresh debris streaks
+V19,37.92754,38.14259,Complex(Rock_Slide-Debris_Avalanche),3.53,2022-09,2025-10,clear,Ahmad Shadab Nazari,"new head scarp at the plateau edge, gullies buried, debris lobe reaching the valley"
+V20,37.9212,38.66886,Rock_Fall,0.41,2020-12,2024-07,not visible,Faizullah Faizy,"bare rocky area already present in 2020, shrubs unchanged"
+V21,37.91664,38.56001,Debris_Avalanche,1.22,2020-12,2023-11,partial,Faizullah Faizy,"grey flow-textured deposit in the lower lobe, sensor colour difference"
+V23,37.88234,38.08599,Rock_Fall,0.62,2020-10,2025-10,partial,Faizullah Faizy,"grey debris streaks in the upper part in 2025, resolution difference"
+V24,37.88099,38.04374,Debris_Avalanche,0.36,,2025-10,not visible,Faizullah Faizy,post-event image in cliff shadow
+V25,37.87044,38.26188,Rock_Fall,0.23,2020-09,2025-08,partial,Faizullah Faizy,"scattered boulders in the lower part in 2025, upper part in shadow in 2020"

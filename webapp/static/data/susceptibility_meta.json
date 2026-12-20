@@ -1,0 +1,80 @@
+{
+  "bounds": [
+    [
+      37.799882117484266,
+      37.949957998328074
+    ],
+    [
+      38.30083994830516,
+      38.750126720532876
+    ]
+  ],
+  "classes": [
+    "Very Low",
+    "Low",
+    "Moderate",
+    "High",
+    "Very High"
+  ],
+  "colors": [
+    "#1a9641",
+    "#a6d96a",
+    "#ffffbf",
+    "#fdae61",
+    "#d7191c"
+  ],
+  "breaks": [
+    0.0,
+    0.13028168678283691,
+    0.27112674713134766,
+    0.44366195797920227,
+    0.6596243977546692,
+    1.0
+  ],
+  "stats": [
+    {
+      "class": "Very Low",
+      "range": "0.000 - 0.130",
+      "area_km2": 1402.26,
+      "area_pct": 36.39,
+      "event_points_pct": 0.0,
+      "frequency_ratio": 0.0
+    },
+    {
+      "class": "Low",
+      "range": "0.130 - 0.271",
+      "area_km2": 1078.71,
+      "area_pct": 28.0,
+      "event_points_pct": 1.43,
+      "frequency_ratio": 0.051
+    },
+    {
+      "class": "Moderate",
+      "range": "0.271 - 0.444",
+      "area_km2": 683.72,
+      "area_pct": 17.74,
+      "event_points_pct": 3.67,
+      "frequency_ratio": 0.207
+    },
+    {
+      "class": "High",
+      "range": "0.444 - 0.660",
+      "area_km2": 432.41,
+      "area_pct": 11.22,
+      "event_points_pct": 9.59,
+      "frequency_ratio": 0.855
+    },
+    {
+      "class": "Very High",
+      "range": "0.660 - 1.000",
+      "area_km2": 255.98,
+      "area_pct": 6.64,
+      "event_points_pct": 85.31,
+      "frequency_ratio": 12.847
+    }
+  ],
+  "total_area_km2": 3853.07,
+  "model": "Random Forest",
+  "study_area": "Malatya \u2013 Ad\u0131yaman section of the East Anatolian Fault zone, T\u00fcrkiye",
+  "event": "6 February 2023 Kahramanmara\u015f earthquakes (Mw 7.8 and Mw 7.5)"
+}

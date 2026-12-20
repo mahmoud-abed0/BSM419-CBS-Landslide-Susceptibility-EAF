@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Landslide DSS · East Anatolian Fault</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  {% if synthetic %}
+  <div class="demo-banner">SYNTHETIC DEMO DATA — the map and numbers are NOT real. Replace data/raw with your Google Earth Engine exports.</div>
+  {% endif %}
+  <header>
+    <div class="brand"><span class="brand-mark">▲</span> Landslide DSS <span class="sub">East Anatolian Fault · 2023 earthquakes</span></div>
+    <div class="header-right">
+      <span class="badge" id="model-badge">model …</span>
+      <span class="muted">{{ user }}</span>
+      <a href="{{ url_for('logout') }}" class="link">Sign out</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="map-wrap">
+      <div id="map"></div>
+      <div class="map-tools">
+        <label>Layer opacity <input type="range" id="opacity" min="0" max="1" step="0.05" value="0.7"></label>
+        <button id="btn-town" type="button">Zoom to study area</button>
+      </div>
+      <div class="legend" id="legend"></div>
+    </section>
+
+    <aside>
+      <nav class="tabs">
+        <button data-tab="point" class="active">Point analysis</button>
+        <button data-tab="stats">Area statistics</button>
+        <button data-tab="model">Model</button>
+        <button data-tab="about">About</button>
+      </nav>
+
+      <div class="tab" id="tab-point">
+        <p class="hint" id="point-hint">Click anywhere on the map to analyse that location.</p>
+        <div id="point-result" hidden>
+          <div class="result-head">
+            <div>
+              <div class="muted" id="point-coords"></div>
+              <div class="class-pill" id="point-class"></div>
+            </div>
+            <div class="prob"><span id="point-prob">–</span><small>landslide probability</small></div>
+          </div>
+          <div class="gauge"><div id="gauge-fill"></div></div>
+
+          <h3>What-if scenario</h3>
+          <label class="row">Earthquake shaking (PGA) <span id="pga-label">100%</span></label>
+          <input type="range" id="pga" min="0" max="200" step="5" value="100">
+          <label class="row">Mean annual rainfall <span id="rain-label">100%</span></label>
+          <input type="range" id="rain" min="50" max="200" step="5" value="100">
+          <label class="row">Land cover
+            <select id="landcover"></select>
+          </label>
+          <div class="scenario-out">Scenario probability: <b id="scenario-prob">–</b> <span id="scenario-class"></span></div>
+
+          <h3>Conditioning factors at this pixel</h3>
+          <table class="factors" id="factor-table"></table>
+        </div>
+      </div>
+
+      <div class="tab" id="tab-stats" hidden>
+        <h3>Area per susceptibility class</h3>
+        <div id="class-bars"></div>
+        <p class="muted small" id="stats-note"></p>
+        <h3>Validation with landslide points</h3>
+        <table class="factors" id="fr-table"></table>
+        <p class="muted small">Frequency ratio = share of landslide points ÷ share of area. Values above 1 mean the class holds more landslides than its size would suggest.</p>
+      </div>
+
+      <div class="tab" id="tab-model" hidden>
+        <h3>Test-set performance</h3>
+        <table class="metrics" id="metrics-table"></table>
+        <p class="muted small">Round 1 = default parameters, round 2 = tuned with Particle Swarm Optimization. ★ = model used for the map.</p>
+        <h3>Most influential factors</h3>
+        <div id="importance"></div>
+        <h3>Figures</h3>
+        <div class="figs">
+          <img src="{{ url_for('figures', name='roc_round2_pso.png') }}" alt="ROC curves" loading="lazy">
+          <img src="{{ url_for('figures', name='model_comparison.png') }}" alt="Model comparison" loading="lazy">
+          <img src="{{ url_for('figures', name='pso_convergence.png') }}" alt="PSO convergence" loading="lazy">
+        </div>
+      </div>
+
+      <div class="tab" id="tab-about" hidden>
+        <h3>About this system</h3>
+        <p>{{ title }}.</p>
+        <p id="about-event"></p>
+        <p>The susceptibility layer was produced by applying the selected machine-learning model to 15 landslide
+          conditioning factors prepared in Google Earth Engine. Use it to locate slopes where earthquake-triggered landslides
+          are most likely, to check roads, villages and planned construction sites, and to test how stronger shaking,
+          wetter conditions or deforestation change the hazard at a site. Red lines are active faults (GEM Global Active Faults, CC BY-SA 4.0).</p>
+        <h3>Factors and sources</h3>
+        <table class="factors" id="sources-table"></table>
+      </div>
+    </aside>
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Landslide DSS</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="login-page">
+  <form class="login-card" method="post">
+    <div class="brand"><span class="brand-mark">▲</span> Landslide DSS</div>
+    <p class="muted">East Anatolian Fault · earthquake-triggered landslide decision support</p>
+    {% if no_users %}
+      <p class="notice">No user exists yet. In a terminal run<br><code>python webapp/create_user.py admin</code></p>
+    {% endif %}
+    {% if error %}<p class="error">{{ error }}</p>{% endif %}
+    <label>Username <input name="username" autocomplete="username" required autofocus></label>
+    <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+    <button type="submit">Sign in</button>
+  </form>
+</body>
+</html>

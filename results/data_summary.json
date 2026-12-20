@@ -1,0 +1,15 @@
+{
+  "n_points": 990,
+  "n_pos": 490,
+  "n_neg": 500,
+  "dropped_missing": 0,
+  "dropped_duplicates": 10,
+  "max_vif": {
+    "factor": "twi",
+    "VIF": 14.307
+  },
+  "high_vif_factors": [
+    "twi",
+    "spi"
+  ]
+}

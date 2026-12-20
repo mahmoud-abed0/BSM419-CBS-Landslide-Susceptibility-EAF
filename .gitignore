@@ -1,0 +1,23 @@
+﻿# environment and secrets
+.venv/
+__pycache__/
+*.pyc
+.env
+webapp/users.json
+LOGIN.txt
+
+# licensed landslide inventory: do not publish (see README)
+gee_assets/Landslide_Inventory_EAF.zip
+gee_assets/Training_Points_EAF.zip
+data/raw/Landslide_Inventory_EAF.tif
+*.kml
+
+# large files (GitHub refuses files over 100 MB)
+data/raw/*.tif
+report/Final_Report.html
+*.rar
+*.zip
+!gee_assets/Active_Faults_Turkiye.zip
+
+# Word lock files
+~$*

@@ -1,0 +1,116 @@
+{
+  "name": "Random Forest",
+  "features": [
+    "elevation",
+    "slope",
+    "aspect",
+    "curvature",
+    "tpi",
+    "relief",
+    "twi",
+    "spi",
+    "dist_river",
+    "dist_fault",
+    "pga",
+    "rainfall",
+    "ndvi",
+    "landcover",
+    "clay"
+  ],
+  "params": {
+    "n_estimators": 284,
+    "max_depth": 16,
+    "min_samples_leaf": 1,
+    "max_features": 0.2
+  },
+  "test_metrics": {
+    "Accuracy": 0.898989898989899,
+    "Precision": 0.9333333333333333,
+    "Recall": 0.8571428571428571,
+    "Specificity": 0.94,
+    "F1": 0.8936170212765957,
+    "AUC": 0.9645124716553287,
+    "Kappa": 0.7977941176470589,
+    "CV_AUC_mean": 0.9505672268907561,
+    "CV_AUC_std": 0.0072079955063071655,
+    "train_time_s": 649.1207120418549,
+    "pso_evaluations": 175.0
+  },
+  "feature_ranges": {
+    "elevation": {
+      "min": 671.79,
+      "max": 2225.0,
+      "median": 1281.5
+    },
+    "slope": {
+      "min": 1.8155719150000003,
+      "max": 41.30746904000001,
+      "median": 21.845391
+    },
+    "aspect": {
+      "min": -0.0,
+      "max": 353.46464349999997,
+      "median": 184.462355
+    },
+    "curvature": {
+      "min": -56.11,
+      "max": 55.110000000000014,
+      "median": -1.0
+    },
+    "tpi": {
+      "min": -50.7617658,
+      "max": 44.854538160000004,
+      "median": -3.981079
+    },
+    "relief": {
+      "min": 32.89,
+      "max": 500.55000000000007,
+      "median": 266.0
+    },
+    "twi": {
+      "min": 4.629673396,
+      "max": 14.215083150000002,
+      "median": 6.33764695
+    },
+    "spi": {
+      "min": 1.3571624990000002,
+      "max": 11.594319490000002,
+      "median": 4.46629635
+    },
+    "dist_river": {
+      "min": 0.0,
+      "max": 1202.3353100000002,
+      "median": 280.24507500000004
+    },
+    "dist_fault": {
+      "min": 42.48701049,
+      "max": 25125.132849999998,
+      "median": 3930.0616499999996
+    },
+    "pga": {
+      "min": 15.352428625,
+      "max": 66.934654,
+      "median": 28.3908805
+    },
+    "rainfall": {
+      "min": 434.17603,
+      "max": 624.8202,
+      "median": 534.6812
+    },
+    "ndvi": {
+      "min": 0.02592620986,
+      "max": 0.6358197847,
+      "median": 0.22452434500000001
+    },
+    "landcover": {
+      "min": 10.0,
+      "max": 60.0,
+      "median": 30.0
+    },
+    "clay": {
+      "min": 15.89,
+      "max": 29.0,
+      "median": 22.0
+    }
+  }
+}
